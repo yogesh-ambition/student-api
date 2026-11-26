@@ -48,4 +48,9 @@ public class StudentController {
     public void delete(@PathVariable Long id) {
         repository.delete(getById(id));
     }
+
+    @GetMapping("/hello")
+    public String hello() {
+        return "Deployed by GitHub Actions";
+    }
 }
